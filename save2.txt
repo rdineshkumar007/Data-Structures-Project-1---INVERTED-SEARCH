@@ -1,0 +1,10 @@
+#:0
+abacus:1:file1.txt:1:#
+abikash:2:file1.txt:1:file2.txt:2:#
+apple:2:file1.txt:1:file2.txt:1:#
+#:6
+get:1:file2.txt:1:#
+govind:2:file1.txt:1:file2.txt:1:#
+grocery:1:file1.txt:1:#
+#:7
+hi:1:file2.txt:1:#

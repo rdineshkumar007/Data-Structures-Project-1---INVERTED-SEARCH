@@ -1,0 +1,25 @@
+# depslib dependency file v1.0
+1759898437 source:c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 1 - inverted search\inverted_search\main.c
+	"header.h"
+
+1759901143 source:c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 1 - inverted search\inverted_search\functions.c
+	"header.h"
+
+1759901143 c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 1 - inverted search\inverted_search\header.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+
+1760421112 source:c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 1 - inverted search\ds - project 1 - inverted search (dineshkumar r - 25012b_058)\functions.c
+	"header.h"
+
+1760271724 c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 1 - inverted search\ds - project 1 - inverted search (dineshkumar r - 25012b_058)\header.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+
+1760271724 source:c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 1 - inverted search\ds - project 1 - inverted search (dineshkumar r - 25012b_058)\main.c
+	"header.h"
+
